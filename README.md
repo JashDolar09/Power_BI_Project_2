@@ -1,9 +1,3 @@
-
----
-
-### **📄 Project 2 – `README.md` (Copy-Paste Ready)**
-
-```markdown
 # 🛍️ Power BI Project 2 – Myntra E-Commerce Sales & Inventory Dashboard
 
 ### Power BI, Power Query Data Modeling, DAX Measures & Interactive Business Reporting
@@ -32,6 +26,7 @@ A walkthrough video demonstrating the Power Query transformations, data modeling
 This project focuses on transforming raw e-commerce retail records into an actionable analytical report using **Microsoft Power BI Desktop**. It covers multi-table Power Query transformations, column unpivoting, query merging, custom DAX calculations, and dynamic visual filtering.
 
 ### Core Power BI Skills Applied
+
 - **📂 Data Import & Integration:** Connect and combine raw CSV/Excel retail datasets in Power BI Desktop.
 - **🔄 Power Query Transformations:** Perform query merging, column unpivoting, data type enforcement, and null/duplicate handling.
 - **🧮 DAX Measures:** Build dynamic business KPIs including `Total Orders`, `Total Revenue`, and `Total Inventory`.
@@ -58,11 +53,13 @@ This project focuses on transforming raw e-commerce retail records into an actio
 ## 📊 Dashboard Structure & Key Metrics
 
 ### Key Performance Indicators (KPIs)
+
 1. **Total Orders** – Tracks overall customer order volume across the selected period and filters.
 2. **Total Revenue** – Measures gross e-commerce sales revenue generated across categories and brands.
 3. **Total Inventory** – Monitors available stock levels to evaluate supply-demand alignment.
 
 ### Analytical Visuals & Interactions
+
 - **Category & Sub-Category Performance:** Compares revenue and order contribution across fashion and lifestyle categories.
 - **Brand-Level Breakdown:** Highlights top-performing brands by revenue and order share.
 - **Inventory vs. Sales Comparison:** Evaluates stock availability against order demand to spot overstocked or fast-moving items.
@@ -85,22 +82,25 @@ Before loading data into the Power BI model, the following steps were executed i
 
 ## 🧮 DAX Measures Created
 
+**1. Total Orders**
+
 ```dax
 Total Orders = DISTINCTCOUNT('Orders'[Order_ID])
-
 ```
+
+**2. Total Revenue**
 
 ```dax
 Total Revenue = SUM('Orders'[Revenue])
-
 ```
+
+**3. Total Inventory**
 
 ```dax
 Total Inventory = SUM('Inventory'[Stock_Quantity])
-
 ```
 
-*(Note: Table and column names correspond to the cleaned schema inside `Myntra_Dashboard.pbix`.)*
+> **Note:** Table and column names correspond to the cleaned schema inside `Myntra_Dashboard.pbix`.
 
 ---
 
@@ -113,7 +113,6 @@ Power_BI_Project_2/
 ├── ScreenShoot/              # Dashboard and Power Query visual captures
 ├── Myntra_Dashboard.pbix     # Main Power BI Desktop report file
 └── README.md                 # Project documentation
-
 ```
 
 ---
@@ -130,9 +129,9 @@ Visual captures of the Power Query steps, data model, and completed dashboard pa
 
 ## 🎯 Key Takeaways & Learning Outcomes
 
-* Mastered multi-table preparation in **Power Query** using **Merge Queries** and **Unpivot Columns**.
-* Built reusable **DAX measures** (`Total Orders`, `Total Revenue`, `Total Inventory`) for accurate executive reporting.
-* Designed an intuitive, clutter-free **Power BI dashboard** tailored for e-commerce decision-making.
+- Mastered multi-table preparation in **Power Query** using **Merge Queries** and **Unpivot Columns**.
+- Built reusable **DAX measures** (`Total Orders`, `Total Revenue`, `Total Inventory`) for accurate executive reporting.
+- Designed an intuitive, clutter-free **Power BI dashboard** tailored for e-commerce decision-making.
 
 ---
 
@@ -140,7 +139,3 @@ Visual captures of the Power Query steps, data model, and completed dashboard pa
 
 1. **Initial Commit** – Uploaded `Myntra_Dashboard.pbix` and raw dataset files.
 2. **Documentation & Visuals** – Added dashboard screenshots and structured `README.md` documentation.
-
-```
-
----
