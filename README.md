@@ -17,7 +17,7 @@ GitHub: [@JashDolar09](https://github.com/JashDolar09)
 
 A walkthrough video demonstrating the Power Query transformations, data modeling, DAX formulas, report visuals, and slicer interactions will be linked below.
 
-- **Video Walkthrough:** *Link to be updated upon recording*
+- **Video Walkthrough:** *https://drive.google.com/file/d/1cdg9wfm7GvSx9I3A8cGDxngPWGS4CaLk/view?usp=sharing*
 
 ---
 
